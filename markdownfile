@@ -1,0 +1,9 @@
+This project is a about building team of AI models that can be trained based on a score they got by working together. 
+
+Alpha - the vision transformer, searches through a set of pdfs, websites or images and identifys buttons or information.
+Beta - Not decided yet
+
+The AI models are going to be written in Rust instead of Python.
+
+AI coder log:
+Translate #attachment:vision_transformer.py into rust into alpha, is going to be tha vision transformer. AI training method is still undecided, we just translate the Python into rust and try to make it work like the original, that is the goal. 
